@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: 코드라떼 자바 프로그래밍
+  structure:
+    - type: space
+      key: space-1
+      title: 코드라떼 자바로 배우는 프로그래밍
+      path: undefined
+      default: true
+      content:
+        directory: ./docs
